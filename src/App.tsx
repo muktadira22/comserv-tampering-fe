@@ -1,11 +1,11 @@
 import './App.css';
+import { HomePage } from './components/pages/HomePage';
 
 const App = () => {
   return (
-    <div className="content">
-      <h1>Rsbuild with React</h1>
-      <p>Start building amazing things with Rsbuild.</p>
-    </div>
+    <main className="min-h-screen bg-gray-50">
+      <HomePage />
+    </main>
   );
 };
 
